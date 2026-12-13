@@ -1,17 +1,17 @@
-# Learning Express
+# Railberry Junction — Reading & Math Adventures
 
 A free, train-themed reading and math practice game for grades 1–6, made for children getting ready for the Florida FAST tests.
 
-I made Learning Express so my son could practice at home. I'm sharing it freely with other families. It works offline and requires no account.
+I made Railberry Junction so my son could practice at home. I'm sharing it freely with other families. It works offline and requires no account.
 
-## Download Learning Express v1.4
+## Download Railberry Junction v1.5
 
-- **[Download for Windows (1.37 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Learning-Express-Windows-v1.4.zip)** for Windows 10 or 11.
-- **[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Learning-Express-Chromebook-v1.4.zip)** to play in a browser. This edition also works on Windows.
+- **[Download for Windows (1.38 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Railberry-Junction-Windows-v1.5.zip)** for Windows 10 or 11.
+- **[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Railberry-Junction-Chromebook-v1.5.zip)** to play in a browser. This edition also works on Windows.
 
 [How to open the game and choose your child's grade](INSTALL.md)
 
-![Learning Express home screen showing the Reading Line, Math Line, and Big Trip](images/home-screen.png)
+![Railberry Junction home screen showing the Reading Line, Math Line, and Big Trip](images/home-screen.png)
 
 ## What is in the game
 
@@ -31,7 +31,7 @@ I made Learning Express so my son could practice at home. I'm sharing it freely 
 
 ## Good to know
 
-- **Grades 3–6:** the real FAST test for these grades is longer, uses full reading passages and has some questions that are not multiple choice. Learning Express keeps short three-choice questions, so it practices the same skills but does not look like the real test.
+- **Grades 3–6:** the real FAST test for these grades is longer, uses full reading passages and has some questions that are not multiple choice. Railberry Junction keeps short three-choice questions, so it practices the same skills but does not look like the real test.
 - **Windows warning:** Windows may say "Windows protected your PC" the first time, because the app is home-made and not signed. The installation guide shows what to do.
 - **Chromebook:** answers are saved inside the Chrome browser. Clearing Chrome's browsing data deletes them.
 - **School Chromebooks** may be locked so they cannot open downloaded files. A personal Chromebook works.
@@ -39,7 +39,7 @@ I made Learning Express so my son could practice at home. I'm sharing it freely 
 
 ## About the practice questions
 
-**Learning Express is not affiliated with, endorsed by or sponsored by the Florida Department of Education, the FAST program, Renaissance (the Star tests) or Cambium Assessment.** Those names belong to their owners and are used here only to say what the practice is for.
+**Railberry Junction is not affiliated with, endorsed by or sponsored by the Florida Department of Education, the FAST program, Renaissance (the Star tests) or Cambium Assessment.** Those names belong to their owners and are used here only to say what the practice is for.
 
 - Every question is original. Nothing is copied from an official test.
 - The game does not adapt or score like the real test.
@@ -49,6 +49,6 @@ For official information, go to the [Florida FAST family resources](https://flfa
 
 ## Sharing and licence
 
-**Free for non-commercial use only.** Learning Express is licensed under [CC BY-NC 4.0](LICENSE.md): you may use it and share it for free, but you may not sell it or use it commercially.
+**Free for non-commercial use only.** Railberry Junction is licensed under [CC BY-NC 4.0](LICENSE.md): you may use it and share it for free, but you may not sell it or use it commercially.
 
 You are welcome to pass this on to other families. Share this page or the original ZIP, not a folder you have already played from: a used Windows folder holds your children's names and answers.

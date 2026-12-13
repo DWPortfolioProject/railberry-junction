@@ -1,14 +1,14 @@
 # Licence
 
-Learning Express © 2026 DWPortfolioProject.
+Railberry Junction © 2026 DWPortfolioProject.
 
-Learning Express, including the game, its questions, its artwork and its printable practice tests, is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International** licence (CC BY-NC 4.0).
+Railberry Junction, including the game, its questions, its artwork and its printable practice tests, is licensed under the **Creative Commons Attribution-NonCommercial 4.0 International** licence (CC BY-NC 4.0).
 
 The full legal text is at <https://creativecommons.org/licenses/by-nc/4.0/legalcode>. That text is the licence. The summary below is only a plain-language guide to it.
 
 ## You may
 
-- Download and use Learning Express for free, at home or in a classroom.
+- Download and use Railberry Junction for free, at home or in a classroom.
 - Copy it and pass it on to other families and teachers, for free.
 
 ## You may not
@@ -17,14 +17,14 @@ The full legal text is at <https://creativecommons.org/licenses/by-nc/4.0/legalc
 
 ## If you share it
 
-- Say where it came from: "Learning Express" with a link to <https://github.com/DWPortfolioProject/learning-express>.
+- Say where it came from: "Railberry Junction" with a link to <https://github.com/DWPortfolioProject/learning-express>.
 - Keep this licence with it.
 - If you changed anything, say so.
 
 ## No warranty
 
-Learning Express is provided as it is, with no warranty of any kind. It is home-made practice and results do not predict a test score.
+Railberry Junction is provided as it is, with no warranty of any kind. It is home-made practice and results do not predict a test score.
 
 ## Names of others
 
-The names Florida FAST, Florida Department of Education, Renaissance, Star and Cambium Assessment belong to their owners. This licence does not cover them. Learning Express is not affiliated with any of them.
+The names Florida FAST, Florida Department of Education, Renaissance, Star and Cambium Assessment belong to their owners. This licence does not cover them. Railberry Junction is not affiliated with any of them.

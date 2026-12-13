@@ -16,7 +16,7 @@ You need Windows 10 or 11 with Microsoft Edge or Google Chrome. There is nothing
 
 ### 1. Download
 
-[Download for Windows (1.38 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Railberry-Junction-Windows-v1.5.zip). Open your **Downloads** folder to find the ZIP.
+[Download for Windows (1.38 MB)](https://raw.githubusercontent.com/DWPortfolioProject/railberry-junction/main/Railberry-Junction-Windows-v1.5.zip). Open your **Downloads** folder to find the ZIP.
 
 ### 2. Extract the ZIP
 
@@ -63,7 +63,7 @@ There is nothing to install. The game is a web page that opens in Chrome and wor
 
 ### 1. Download
 
-[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Railberry-Junction-Chromebook-v1.5.zip). Open your **Downloads** folder to find the ZIP.
+[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/railberry-junction/main/Railberry-Junction-Chromebook-v1.5.zip). Open your **Downloads** folder to find the ZIP.
 
 ### 2. Copy the folder out of the ZIP
 
@@ -114,7 +114,7 @@ Delete the **Railberry Junction** folder and the bookmark.
 
 Use the **Chromebook** ZIP. It works in Chrome, Edge, Safari or Firefox:
 
-1. [Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Railberry-Junction-Chromebook-v1.5.zip) and extract the ZIP. On Windows, right-click it and choose **Extract All**.
+1. [Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/railberry-junction/main/Railberry-Junction-Chromebook-v1.5.zip) and extract the ZIP. On Windows, right-click it and choose **Extract All**.
 2. Open the **Railberry Junction** folder and double-click **Railberry Junction.html**.
 
 On the first visit, pick your child's grade and choose **Start riding** with a first name or nickname, or **Play without a name**. Answers are saved inside that browser, so always use the same browser and the same folder.

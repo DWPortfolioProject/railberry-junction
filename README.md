@@ -6,8 +6,8 @@ I made Railberry Junction so my son could practice at home. I'm sharing it freel
 
 ## Download Railberry Junction v1.5
 
-- **[Download for Windows (1.38 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Railberry-Junction-Windows-v1.5.zip)** for Windows 10 or 11.
-- **[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Railberry-Junction-Chromebook-v1.5.zip)** to play in a browser. This edition also works on Windows.
+- **[Download for Windows (1.38 MB)](https://raw.githubusercontent.com/DWPortfolioProject/railberry-junction/main/Railberry-Junction-Windows-v1.5.zip)** for Windows 10 or 11.
+- **[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/railberry-junction/main/Railberry-Junction-Chromebook-v1.5.zip)** to play in a browser. This edition also works on Windows.
 
 [How to open the game and choose your child's grade](INSTALL.md)
 

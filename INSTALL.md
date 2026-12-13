@@ -16,9 +16,7 @@ You need Windows 10 or 11 with Microsoft Edge or Google Chrome. There is nothing
 
 ### 1. Download
 
-1. On the [main page](README.md), click **Learning-Express-Windows-v1.4.zip**.
-2. On the page that opens, click the **download** button (the arrow pointing down, near the top right of the file box).
-3. The ZIP is saved in your **Downloads** folder.
+[Download for Windows (1.37 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Learning-Express-Windows-v1.4.zip). Open your **Downloads** folder to find the ZIP.
 
 ### 2. Extract the ZIP
 
@@ -32,14 +30,13 @@ Do not run the game from inside the ZIP. It cannot save answers there.
 
 1. Open the extracted **Learning Express** folder.
 2. Double-click **Learning Express.exe**.
-3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. Windows shows this because the app is home-made and not signed.
+3. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. The Windows app is unsigned. You can also close the warning and [use the browser edition](#mac-or-another-computer).
 4. The game opens in its own window. A **Learning Express** shortcut with a train icon is added to your Desktop.
 
 ### 4. Set up your child
 
-1. On **Who is riding today?**, type your child's name.
-2. Pick their grade.
-3. Click **Start riding**.
+1. On **Who is riding today?**, pick your child's grade.
+2. Enter a first name or nickname and choose **Start riding**, or select **Play without a name**.
 
 Next time, double-click the **Learning Express** shortcut on the Desktop. To finish, close the game window.
 
@@ -66,9 +63,7 @@ There is nothing to install. The game is a web page that opens in Chrome and wor
 
 ### 1. Download
 
-1. On the [main page](README.md), click **Learning-Express-Chromebook-v1.4.zip**.
-2. On the page that opens, click the **download** button (the arrow pointing down, near the top right of the file box).
-3. The ZIP is saved in **Downloads**.
+[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Learning-Express-Chromebook-v1.4.zip). Open your **Downloads** folder to find the ZIP.
 
 ### 2. Copy the folder out of the ZIP
 
@@ -86,9 +81,8 @@ Do not run the game from inside the ZIP. It cannot keep its place there.
 
 ### 4. Set up your child
 
-1. On **Who is riding today?**, type your child's name.
-2. Pick their grade.
-3. Click **Start riding**.
+1. On **Who is riding today?**, pick your child's grade.
+2. Enter a first name or nickname and choose **Start riding**, or select **Play without a name**.
 
 ### 5. Make it easy to find again
 
@@ -120,10 +114,10 @@ Delete the **Learning Express** folder and the bookmark.
 
 Use the **Chromebook** ZIP. It works in Chrome, Edge, Safari or Firefox:
 
-1. Download **Learning-Express-Chromebook-v1.4.zip** and extract it.
+1. [Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Learning-Express-Chromebook-v1.4.zip) and extract the ZIP. On Windows, right-click it and choose **Extract All**.
 2. Open the **Learning Express** folder and double-click **Learning Express.html**.
 
-Answers are saved inside that browser, so always use the same browser and the same folder.
+On the first visit, pick your child's grade and choose **Start riding** with a first name or nickname, or **Play without a name**. Answers are saved inside that browser, so always use the same browser and the same folder.
 
 ---
 
@@ -131,7 +125,7 @@ Answers are saved inside that browser, so always use the same browser and the sa
 
 | What you see | What to do |
 | --- | --- |
-| Windows says "Windows protected your PC" | Click **More info**, then **Run anyway**. |
+| Windows says "Windows protected your PC" | To play in your browser, [follow the browser edition steps](#mac-or-another-computer). |
 | Windows: nothing opens | Double-click **Learning Express.exe** again. Check that Edge or Chrome is installed. |
 | Windows: "could not start" message | Move the whole extracted folder into **Documents** and try again. |
 | A notice at the top says answers are not being saved | Windows: close the game and start it again. Chromebook: check you opened the file from **My files**, not from inside the ZIP, and that you are not in a Guest or Incognito window. |

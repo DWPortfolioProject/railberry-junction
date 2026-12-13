@@ -2,28 +2,16 @@
 
 A free, train-themed reading and math practice game for grades 1–6, made for children getting ready for the Florida FAST tests.
 
-## Who made this, and what it is not
+I made Learning Express so my son could practice at home. I'm sharing it freely with other families. It works offline and requires no account.
 
-I am a parent. I made Learning Express to help my own child practice, and I am sharing it in case it helps another family.
+## Download Learning Express v1.4
 
-**Learning Express is not affiliated with, endorsed by or sponsored by the Florida Department of Education, the FAST program, Renaissance (the Star tests) or Cambium Assessment.** Those names belong to their owners and are used here only to say what the practice is for.
+- **[Download for Windows (1.37 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Learning-Express-Windows-v1.4.zip)** for Windows 10 or 11.
+- **[Download for Chromebook or Mac (1.35 MB)](https://raw.githubusercontent.com/DWPortfolioProject/learning-express/main/Learning-Express-Chromebook-v1.4.zip)** to play in a browser. This edition also works on Windows.
 
-- Every question is original. Nothing is copied from an official test.
-- The game does not adapt or score like the real test.
-- Results are practice information. They do not predict a child's FAST score.
+[How to open the game and choose your child's grade](INSTALL.md)
 
-For official information, go to the [Florida FAST family resources](https://flfast.org/families.html).
-
-## Download
-
-| Your computer | File to download |
-| --- | --- |
-| Windows 10 or 11 | [Learning-Express-Windows-v1.4.zip](Learning-Express-Windows-v1.4.zip) |
-| Chromebook (or any computer with a web browser) | [Learning-Express-Chromebook-v1.4.zip](Learning-Express-Chromebook-v1.4.zip) |
-
-Then follow the **[step-by-step installation guide](INSTALL.md)**.
-
-This is version 1.4. Each ZIP is about 1.5 MB and has its own READ ME with full details.
+![Learning Express home screen showing the Reading Line, Math Line, and Big Trip](images/home-screen.png)
 
 ## What is in the game
 
@@ -48,6 +36,16 @@ This is version 1.4. Each ZIP is about 1.5 MB and has its own READ ME with full 
 - **Chromebook:** answers are saved inside the Chrome browser. Clearing Chrome's browsing data deletes them.
 - **School Chromebooks** may be locked so they cannot open downloaded files. A personal Chromebook works.
 - Nothing syncs between computers, or between the Windows and Chromebook editions.
+
+## About the practice questions
+
+**Learning Express is not affiliated with, endorsed by or sponsored by the Florida Department of Education, the FAST program, Renaissance (the Star tests) or Cambium Assessment.** Those names belong to their owners and are used here only to say what the practice is for.
+
+- Every question is original. Nothing is copied from an official test.
+- The game does not adapt or score like the real test.
+- Results are practice information. They do not predict a child's FAST score.
+
+For official information, go to the [Florida FAST family resources](https://flfast.org/families.html).
 
 ## Sharing and licence
 
